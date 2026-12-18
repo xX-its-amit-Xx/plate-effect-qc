@@ -1,0 +1,10 @@
+data/profiles/
+data/*.csv.gz
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+*.key
+kaggle.json
+STATE.md
+PAUSED-*.md
